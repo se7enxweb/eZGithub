@@ -104,3 +104,5 @@ This extension is under GNU/GPL v3 : [View the license](http://www.gnu.org/copyl
 ### API
 
 This extension is currently based on : [API v3](http://developer.github.com/v3/).
+
+**Official status:** Officially Approved for Exponential 6.

@@ -1,0 +1,38 @@
+{
+    "name": "se7enxweb/ezgithub",
+    "description": "This extension allow you to list gists and repositories from Github to your eZ Publish website. It could display informations about users too.",
+    "type": "exponential-extension",
+    "keywords": [
+        "exponential",
+        "exponential-extension",
+        "ezpublish-legacy"
+    ],
+    "homepage": "https://github.com/se7enxweb/eZGithub",
+    "authors": [
+        {
+            "name": "lolautruche",
+            "homepage": "https://github.com/lolautruche",
+            "role": "Original author"
+        },
+        {
+            "name": "7x",
+            "homepage": "https://se7enx.com",
+            "email": "info@se7enx.com",
+            "role": "Maintainer"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/se7enxweb/eZGithub/issues",
+        "source": "https://github.com/se7enxweb/eZGithub"
+    },
+    "require": {
+        "php": ">=8.0",
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
+    },
+    "extra": {
+        "exponential": { "status": "approved" },
+        "installer-name": "eZGithub",
+        "exponential-extension-name": "eZGithub",
+        "ezpublish-legacy-extension-name": "eZGithub"
+    }
+}
